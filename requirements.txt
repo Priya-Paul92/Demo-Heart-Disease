@@ -5,3 +5,5 @@ seaborn
 matplotlib
 streamlit
 joblib
+altair
+numpy
